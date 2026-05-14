@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat</title>
+</head>
+<body>
+
+<h2>💬 Website Chat</h2>
+
+<div style="margin-bottom:20px;">
+    {% for role, msg in chat %}
+        <p><b>{{ role }}:</b> {{ msg }}</p>
+    {% endfor %}
+</div>
+
+<form method="POST">
+    <input type="text" name="question" placeholder="Ask something..." style="width:300px;">
+    <button type="submit">Send</button>
+</form>
+
+<br>
+<a href="/">← Load another website</a>
+
+</body>
+</html>
